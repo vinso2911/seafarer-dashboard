@@ -1,0 +1,42 @@
+# Railway ignore file - files to exclude from deployment
+# Keep data files - DO NOT ignore CSV files!
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+vin/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Analysis outputs (optional - you may want to include these)
+# analysis_output/
+
+# Git
+.git/
+.gitignore
+
+# Railway files
+.railway/
+railway.toml
+

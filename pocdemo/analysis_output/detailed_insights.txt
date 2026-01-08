@@ -1,0 +1,110 @@
+================================================================================
+HEALTH SCORE ANALYSIS BY AGE GROUP + DEPARTMENT + TEMPERATURE
+================================================================================
+
+⚠️ WORST HEALTH SCORE COMBINATIONS (Lowest Average Health Scores):
+  • Age 31-35 + NAVIGATION + Hot (>30°C): Avg Health Score = 41.5 (1 records)
+    - Avg HR: 92.3 bpm, Steps: 3067, Sleep: 3.9 hrs
+  • Age 36-40 + GALLEY_CATERING + Hot (>30°C): Avg Health Score = 41.9 (1 records)
+    - Avg HR: 94.6 bpm, Steps: 3221, Sleep: 3.8 hrs
+  • Age 25-30 + ENGINE_ROOM + Hot (>30°C): Avg Health Score = 56.1 (1 records)
+    - Avg HR: 78.4 bpm, Steps: 4165, Sleep: 3.9 hrs
+  • Age 51-55 + ENGINE_ROOM + Cold (<20°C): Avg Health Score = 58.6 (1 records)
+    - Avg HR: 85.9 bpm, Steps: 3037, Sleep: 10.0 hrs
+  • Age 41-45 + NAVIGATION + Hot (>30°C): Avg Health Score = 64.9 (1 records)
+    - Avg HR: 89.7 bpm, Steps: 9353, Sleep: 0.6 hrs
+  • Age 51-55 + DECK_OPERATIONS + Moderate (20-25°C): Avg Health Score = 66.9 (13 records)
+    - Avg HR: 91.4 bpm, Steps: 6680, Sleep: 4.3 hrs
+  • Age 46-50 + GALLEY_CATERING + Moderate (20-25°C): Avg Health Score = 68.0 (29 records)
+    - Avg HR: 89.5 bpm, Steps: 6369, Sleep: 4.4 hrs
+  • Age 51-55 + GALLEY_CATERING + Moderate (20-25°C): Avg Health Score = 68.5 (33 records)
+    - Avg HR: 91.6 bpm, Steps: 6644, Sleep: 4.8 hrs
+  • Age 31-35 + NAVIGATION + Warm (25-30°C): Avg Health Score = 68.7 (59 records)
+    - Avg HR: 91.8 bpm, Steps: 6524, Sleep: 4.9 hrs
+  • Age 51-55 + ENGINE_ROOM + Warm (25-30°C): Avg Health Score = 69.3 (33 records)
+    - Avg HR: 89.3 bpm, Steps: 6521, Sleep: 5.1 hrs
+
+================================================================================
+LOW HEART RATE ANALYSIS BY AGE GROUP + DEPARTMENT + SHIFT PATTERN
+================================================================================
+
+⚠️ LOW HEART RATE COMBINATIONS (<70 bpm - May indicate fatigue or health concerns):
+  No significant low heart rate patterns found.
+
+================================================================================
+DAY-OF-WEEK PATTERN ANALYSIS
+================================================================================
+
+⚠️ WORST HEALTH PERFORMANCE BY DAY:
+  • Friday - Age 46-50 - GALLEY_CATERING: Health Score = 53.9
+    - HR: 91.2 bpm, Steps: 4929, Sleep: 3.2 hrs, Work: 3.8 hrs
+  • Saturday - Age 25-30 - DECK_OPERATIONS: Health Score = 58.2
+    - HR: 89.7 bpm, Steps: 5314, Sleep: 5.0 hrs, Work: 4.5 hrs
+  • Sunday - Age 51-55 - GALLEY_CATERING: Health Score = 58.3
+    - HR: 89.7 bpm, Steps: 5239, Sleep: 4.9 hrs, Work: 3.4 hrs
+  • Wednesday - Age 46-50 - ENGINE_ROOM: Health Score = 58.3
+    - HR: 92.4 bpm, Steps: 4869, Sleep: 4.5 hrs, Work: 4.7 hrs
+  • Saturday - Age 51-55 - ENGINE_ROOM: Health Score = 60.1
+    - HR: 88.4 bpm, Steps: 6592, Sleep: 2.6 hrs, Work: 3.7 hrs
+  • Monday - Age 51-55 - DECK_OPERATIONS: Health Score = 62.5
+    - HR: 95.3 bpm, Steps: 7823, Sleep: 2.6 hrs, Work: 4.3 hrs
+  • Thursday - Age 51-55 - DECK_OPERATIONS: Health Score = 62.7
+    - HR: 89.5 bpm, Steps: 5892, Sleep: 4.7 hrs, Work: 4.1 hrs
+  • Wednesday - Age 31-35 - DECK_OPERATIONS: Health Score = 63.3
+    - HR: 93.1 bpm, Steps: 5671, Sleep: 5.1 hrs, Work: 4.4 hrs
+  • Sunday - Age 25-30 - ENGINE_ROOM: Health Score = 64.0
+    - HR: 90.5 bpm, Steps: 6195, Sleep: 5.0 hrs, Work: 3.9 hrs
+  • Wednesday - Age 51-55 - ENGINE_ROOM: Health Score = 64.1
+    - HR: 90.8 bpm, Steps: 5608, Sleep: 4.2 hrs, Work: 4.4 hrs
+
+================================================================================
+TEMPERATURE IMPACT ANALYSIS
+================================================================================
+
+Cold (<20°C):
+  • Age 25-30: Health Score = 78.6, HR = 87.3 bpm
+  • Age 31-35: Health Score = 84.5, HR = 92.8 bpm
+  • Age 36-40: Health Score = 82.5, HR = 87.7 bpm
+  • Age 41-45: Health Score = 89.8, HR = 94.8 bpm
+  • Age 46-50: Health Score = 95.7, HR = 90.9 bpm
+  • Age 51-55: Health Score = 58.6, HR = 85.9 bpm
+
+Moderate (20-25°C):
+  • Age 25-30: Health Score = 72.9, HR = 90.0 bpm
+  • Age 31-35: Health Score = 72.7, HR = 91.3 bpm
+  • Age 36-40: Health Score = 73.8, HR = 89.9 bpm
+  • Age 41-45: Health Score = 73.8, HR = 91.5 bpm
+  • Age 46-50: Health Score = 73.9, HR = 90.5 bpm
+  • Age 51-55: Health Score = 70.3, HR = 91.1 bpm
+
+Warm (25-30°C):
+  • Age 25-30: Health Score = 72.8, HR = 90.3 bpm
+  • Age 31-35: Health Score = 73.2, HR = 90.3 bpm
+  • Age 36-40: Health Score = 71.8, HR = 90.8 bpm
+  • Age 41-45: Health Score = 71.3, HR = 91.3 bpm
+  • Age 46-50: Health Score = 71.7, HR = 91.0 bpm
+  • Age 51-55: Health Score = 74.3, HR = 90.6 bpm
+
+Hot (>30°C):
+  • Age 25-30: Health Score = 79.4, HR = 83.0 bpm
+  • Age 31-35: Health Score = 65.0, HR = 92.3 bpm
+  • Age 36-40: Health Score = 60.8, HR = 90.3 bpm
+  • Age 41-45: Health Score = 82.4, HR = 93.2 bpm
+  • Age 46-50: Health Score = nan, HR = nan bpm
+  • Age 51-55: Health Score = nan, HR = nan bpm
+
+================================================================================
+SPECIFIC RISK SCENARIOS
+================================================================================
+
+⚠️ HIGH RISK: Low Health Score (<50) + High Temperature:
+  • Age 25-30 + DECK_OPERATIONS + Warm (25-30°C): 3 cases, Avg Score = 33.1, Avg HR = 91.4 bpm
+  • Age 31-35 + NAVIGATION + Warm (25-30°C): 13 cases, Avg Score = 35.0, Avg HR = 94.4 bpm
+  • Age 31-35 + GALLEY_CATERING + Warm (25-30°C): 5 cases, Avg Score = 36.3, Avg HR = 97.8 bpm
+  • Age 51-55 + GALLEY_CATERING + Warm (25-30°C): 3 cases, Avg Score = 36.3, Avg HR = 88.6 bpm
+  • Age 25-30 + NAVIGATION + Warm (25-30°C): 11 cases, Avg Score = 36.5, Avg HR = 92.8 bpm
+  • Age 36-40 + ENGINE_ROOM + Warm (25-30°C): 20 cases, Avg Score = 36.7, Avg HR = 94.1 bpm
+  • Age 51-55 + ENGINE_ROOM + Warm (25-30°C): 9 cases, Avg Score = 37.0, Avg HR = 86.6 bpm
+  • Age 41-45 + ENGINE_ROOM + Warm (25-30°C): 20 cases, Avg Score = 37.1, Avg HR = 89.3 bpm
+  • Age 46-50 + NAVIGATION + Warm (25-30°C): 17 cases, Avg Score = 37.2, Avg HR = 94.4 bpm
+  • Age 36-40 + GALLEY_CATERING + Warm (25-30°C): 6 cases, Avg Score = 37.3, Avg HR = 92.9 bpm

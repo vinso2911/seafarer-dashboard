@@ -1,0 +1,217 @@
+================================================================================
+NEXT DAY SHIFT & DEPARTMENT RECOMMENDATIONS
+================================================================================
+
+SHIFT REQUIREMENTS:
+--------------------------------------------------------------------------------
+
+MORNING:
+  Description: Morning shift (06:00-14:00), requires early risers with good morning energy
+  Ideal Wake Time: 5:00 - 8:00
+  Ideal Heart Rate: 65-90 bpm
+  Alertness Priority: High
+
+AFTERNOON:
+  Description: Afternoon shift (14:00-22:00), requires sustained energy
+  Ideal Wake Time: 6:00 - 10:00
+  Ideal Heart Rate: 68-92 bpm
+  Alertness Priority: Moderate
+
+NIGHT:
+  Description: Night shift (22:00-06:00), requires night owls with good night energy
+  Ideal Wake Time: 8:00 - 13:00
+  Ideal Heart Rate: 70-95 bpm
+  Alertness Priority: High
+
+================================================================================
+TOP 20 EMPLOYEES - NEXT DAY RECOMMENDATIONS
+================================================================================
+
+1. CREW-0095
+   Recommended: ENGINE ROOM - AFTERNOON Shift
+   Combined Score: 88.57 (Dept: 80.95, Shift: 100.00)
+   Current: DECK OPERATIONS
+   Health: HR=82.4 bpm, Steps=7661, Sleep=9.2h, Fatigue=0.0
+   Wake Pattern: 8.3:00 average
+
+2. CREW-0011
+   Recommended: NAVIGATION - MORNING Shift
+   Combined Score: 88.42 (Dept: 80.95, Shift: 99.63)
+   Current: DECK OPERATIONS
+   Health: HR=79.1 bpm, Steps=10891, Sleep=9.1h, Fatigue=1.8
+   Wake Pattern: 6.9:00 average
+
+3. CREW-0099
+   Recommended: ENGINE ROOM - AFTERNOON Shift
+   Combined Score: 88.08 (Dept: 80.95, Shift: 98.78)
+   Current: DECK OPERATIONS
+   Health: HR=82.9 bpm, Steps=9150, Sleep=8.4h, Fatigue=8.8
+   Wake Pattern: 8.7:00 average
+
+4. CREW-0062
+   Recommended: DECK OPERATIONS - AFTERNOON Shift
+   Combined Score: 86.95 (Dept: 80.00, Shift: 97.38)
+   Current: DECK OPERATIONS
+   Health: HR=81.9 bpm, Steps=9291, Sleep=7.0h, Fatigue=18.8
+   Wake Pattern: 8.2:00 average
+
+5. CREW-0061
+   Recommended: GALLEY CATERING - AFTERNOON Shift
+   Combined Score: 86.69 (Dept: 80.00, Shift: 96.74)
+   Current: DECK OPERATIONS
+   Health: HR=78.7 bpm, Steps=7759, Sleep=6.5h, Fatigue=23.5
+   Wake Pattern: 8.3:00 average
+
+6. CREW-0033
+   Recommended: DECK OPERATIONS - NIGHT Shift
+   Combined Score: 86.69 (Dept: 80.00, Shift: 96.71)
+   Current: DECK OPERATIONS
+   Health: HR=86.9 bpm, Steps=10726, Sleep=7.7h, Fatigue=15.8
+   Wake Pattern: 8.5:00 average
+
+7. CREW-0073
+   Recommended: ENGINE ROOM - NIGHT Shift
+   Combined Score: 84.79 (Dept: 76.01, Shift: 97.94)
+   Current: DECK OPERATIONS
+   Health: HR=88.5 bpm, Steps=11759, Sleep=8.1h, Fatigue=9.9
+   Wake Pattern: 8.4:00 average
+
+8. CREW-0097
+   Recommended: DECK OPERATIONS - NIGHT Shift
+   Combined Score: 83.88 (Dept: 79.76, Shift: 90.07)
+   Current: DECK OPERATIONS
+   Health: HR=90.2 bpm, Steps=10281, Sleep=6.3h, Fatigue=28.6
+   Wake Pattern: 8.2:00 average
+
+9. CREW-0094
+   Recommended: GALLEY CATERING - MORNING Shift
+   Combined Score: 83.79 (Dept: 79.46, Shift: 90.28)
+   Current: DECK OPERATIONS
+   Health: HR=82.6 bpm, Steps=7437, Sleep=5.9h, Fatigue=35.7
+   Wake Pattern: 7.4:00 average
+
+10. CREW-0080
+   Recommended: NAVIGATION - AFTERNOON Shift
+   Combined Score: 83.25 (Dept: 75.51, Shift: 94.85)
+   Current: DECK OPERATIONS
+   Health: HR=80.2 bpm, Steps=8728, Sleep=6.3h, Fatigue=31.3
+   Wake Pattern: 8.8:00 average
+
+11. CREW-0001
+   Recommended: GALLEY CATERING - MORNING Shift
+   Combined Score: 83.00 (Dept: 80.00, Shift: 87.49)
+   Current: DECK OPERATIONS
+   Health: HR=92.2 bpm, Steps=9822, Sleep=6.1h, Fatigue=28.8
+   Wake Pattern: 7.7:00 average
+
+12. CREW-0074
+   Recommended: ENGINE ROOM - NIGHT Shift
+   Combined Score: 82.77 (Dept: 74.51, Shift: 95.16)
+   Current: DECK OPERATIONS
+   Health: HR=89.8 bpm, Steps=8852, Sleep=7.2h, Fatigue=18.0
+   Wake Pattern: 8.5:00 average
+
+13. CREW-0046
+   Recommended: DECK OPERATIONS - MORNING Shift
+   Combined Score: 82.60 (Dept: 73.83, Shift: 95.76)
+   Current: DECK OPERATIONS
+   Health: HR=88.3 bpm, Steps=6025, Sleep=7.3h, Fatigue=17.4
+   Wake Pattern: 7.5:00 average
+
+14. CREW-0079
+   Recommended: GALLEY CATERING - NIGHT Shift
+   Combined Score: 82.25 (Dept: 71.36, Shift: 98.58)
+   Current: DECK OPERATIONS
+   Health: HR=94.8 bpm, Steps=3926, Sleep=8.2h, Fatigue=6.8
+   Wake Pattern: 8.5:00 average
+
+15. CREW-0023
+   Recommended: DECK OPERATIONS - NIGHT Shift
+   Combined Score: 82.21 (Dept: 80.00, Shift: 85.52)
+   Current: DECK OPERATIONS
+   Health: HR=88.7 bpm, Steps=8410, Sleep=5.4h, Fatigue=41.1
+   Wake Pattern: 8.3:00 average
+
+16. CREW-0052
+   Recommended: GALLEY CATERING - AFTERNOON Shift
+   Combined Score: 82.19 (Dept: 72.69, Shift: 96.45)
+   Current: DECK OPERATIONS
+   Health: HR=85.1 bpm, Steps=6998, Sleep=6.7h, Fatigue=25.6
+   Wake Pattern: 8.1:00 average
+
+17. CREW-0053
+   Recommended: DECK OPERATIONS - AFTERNOON Shift
+   Combined Score: 82.06 (Dept: 80.00, Shift: 85.14)
+   Current: DECK OPERATIONS
+   Health: HR=86.5 bpm, Steps=10298, Sleep=4.3h, Fatigue=45.0
+   Wake Pattern: 8.4:00 average
+
+18. CREW-0089
+   Recommended: ENGINE ROOM - MORNING Shift
+   Combined Score: 81.54 (Dept: 80.95, Shift: 82.43)
+   Current: DECK OPERATIONS
+   Health: HR=81.9 bpm, Steps=7552, Sleep=4.8h, Fatigue=43.8
+   Wake Pattern: 7.1:00 average
+
+19. CREW-0051
+   Recommended: GALLEY CATERING - MORNING Shift
+   Combined Score: 81.47 (Dept: 80.00, Shift: 83.69)
+   Current: DECK OPERATIONS
+   Health: HR=94.1 bpm, Steps=8378, Sleep=5.3h, Fatigue=39.6
+   Wake Pattern: 6.8:00 average
+
+20. CREW-0038
+   Recommended: GALLEY CATERING - AFTERNOON Shift
+   Combined Score: 81.26 (Dept: 71.69, Shift: 95.60)
+   Current: DECK OPERATIONS
+   Health: HR=92.8 bpm, Steps=9537, Sleep=6.5h, Fatigue=25.6
+   Wake Pattern: 6.7:00 average
+
+================================================================================
+SHIFT-WISE BREAKDOWN
+================================================================================
+
+MORNING SHIFT (31 employees):
+  1. CREW-0011: NAVIGATION (Score: 88.42)
+  2. CREW-0094: GALLEY CATERING (Score: 83.79)
+  3. CREW-0001: GALLEY CATERING (Score: 83.00)
+  4. CREW-0046: DECK OPERATIONS (Score: 82.60)
+  5. CREW-0089: ENGINE ROOM (Score: 81.54)
+
+AFTERNOON SHIFT (37 employees):
+  1. CREW-0095: ENGINE ROOM (Score: 88.57)
+  2. CREW-0099: ENGINE ROOM (Score: 88.08)
+  3. CREW-0062: DECK OPERATIONS (Score: 86.95)
+  4. CREW-0061: GALLEY CATERING (Score: 86.69)
+  5. CREW-0080: NAVIGATION (Score: 83.25)
+
+NIGHT SHIFT (32 employees):
+  1. CREW-0033: DECK OPERATIONS (Score: 86.69)
+  2. CREW-0073: ENGINE ROOM (Score: 84.79)
+  3. CREW-0097: DECK OPERATIONS (Score: 83.88)
+  4. CREW-0074: ENGINE ROOM (Score: 82.77)
+  5. CREW-0079: GALLEY CATERING (Score: 82.25)
+
+================================================================================
+DEPARTMENT-WISE BREAKDOWN
+================================================================================
+
+Deck Operations (27 employees):
+  • NIGHT: 11 employees
+  • AFTERNOON: 10 employees
+  • MORNING: 6 employees
+
+Engine Room (23 employees):
+  • MORNING: 10 employees
+  • AFTERNOON: 9 employees
+  • NIGHT: 4 employees
+
+Navigation (23 employees):
+  • AFTERNOON: 10 employees
+  • MORNING: 7 employees
+  • NIGHT: 6 employees
+
+Galley Catering (27 employees):
+  • NIGHT: 11 employees
+  • AFTERNOON: 8 employees
+  • MORNING: 8 employees

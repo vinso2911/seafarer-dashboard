@@ -1,0 +1,69 @@
+================================================================================
+COMPREHENSIVE DATA ANALYSIS INSIGHTS - SEAFARER EMPLOYEE DATA
+================================================================================
+
+1. OVERALL HEALTH METRICS (Across 100 Employees)
+   • Average Heart Rate: 90.81 bpm
+   • Average Daily Steps: 6965 steps
+   • Average Sleep Hours: 5.17 hours/day
+   • Average Work Hours: 4.55 hours/day
+
+2. HEALTH RISK ASSESSMENT
+   • Employees with elevated heart rate (>100 bpm): 100
+   • Employees with insufficient sleep (<5 hours average): 39
+   • Employees with low activity (<5000 steps): 0
+
+3. WORK-LIFE BALANCE ANALYSIS
+   • Work-to-Sleep Ratio: 0.88
+
+4. ENVIRONMENTAL CONDITIONS
+   • Average Temperature: 25.12°C
+   • Average Humidity: 65.01%
+   • Average Noise Level: 47.88 dBA
+
+5. KEY CORRELATIONS
+   • Steps vs Heart Rate: -0.005
+   • Sleep vs Heart Rate: -0.037
+   • Work Hours vs Heart Rate: 0.033
+
+6. TOP 5 HEALTHIEST EMPLOYEES
+   1. CREW-0079: HR=88.8, Steps=7848, Sleep=6.6h, Score=0.529
+   2. CREW-0032: HR=88.1, Steps=7500, Sleep=6.3h, Score=0.510
+   3. CREW-0042: HR=89.9, Steps=7699, Sleep=6.1h, Score=0.501
+   4. CREW-0001: HR=91.4, Steps=7691, Sleep=6.2h, Score=0.498
+   5. CREW-0087: HR=88.8, Steps=7823, Sleep=5.7h, Score=0.494
+
+7. TOP 5 AT-RISK EMPLOYEES (Require Attention)
+   1. CREW-0097: HR=95.2, Steps=6436, Sleep=4.4h, Score=0.377
+   2. CREW-0058: HR=92.9, Steps=7114, Sleep=3.6h, Score=0.378
+   3. CREW-0057: HR=92.6, Steps=6375, Sleep=4.2h, Score=0.380
+   4. CREW-0048: HR=93.3, Steps=6191, Sleep=4.7h, Score=0.388
+   5. CREW-0065: HR=91.2, Steps=6465, Sleep=4.2h, Score=0.389
+
+8. DEPARTMENT ANALYSIS
+   • Deck Operations: 780 employees
+     - Avg HR: 90.9 bpm
+     - Avg Steps: 6973
+     - Avg Sleep: 5.2h
+   • Engine Room: 750 employees
+     - Avg HR: 90.6 bpm
+     - Avg Steps: 7033
+     - Avg Sleep: 5.1h
+   • Galley Catering: 750 employees
+     - Avg HR: 91.1 bpm
+     - Avg Steps: 6836
+     - Avg Sleep: 5.1h
+   • Navigation: 720 employees
+     - Avg HR: 90.5 bpm
+     - Avg Steps: 7021
+     - Avg Sleep: 5.2h
+
+9. RECOMMENDATIONS
+   • Implement wellness programs for employees with elevated heart rates
+   • Promote better sleep hygiene for employees with <5 hours sleep
+   • Encourage physical activity for low-activity employees
+   • Monitor work hours to prevent overwork and burnout
+   • Consider noise reduction measures if noise levels remain high
+   • Regular health check-ups for at-risk employees
+   • Review department assignments based on health-based recommendations
+   • Consider reassigning employees to departments matching their health profiles
